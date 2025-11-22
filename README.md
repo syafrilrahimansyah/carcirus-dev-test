@@ -1,6 +1,6 @@
 # dev_test_app
 
-A new Flutter project.
+Flutter project for CarCirus Developer Test.
 
 ## Getting Started
 
